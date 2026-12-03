@@ -1,0 +1,13 @@
+- The data covers 01 Jan 2025 to 31 Dec 2025: 1,190 orders, total revenue 41,097,500.00, average order value 34,535.71.
+- Highest-revenue month: 2025-11 (6,338,200.00).
+- Lowest-revenue month: 2025-02 (2,142,000.00).
+- The best month earned 3.0x the revenue of the weakest month.
+- Largest month-on-month rise: 2025-03 (+52.0%). Largest fall: 2025-12 (-34.1%).
+- Trend across 12 complete months: revenue is rising by about 7.0% of the average month per month (straight-line fit).
+- Top product by revenue: Laptop (14,190,000.00, 34.5% of revenue).
+- Headphones sells the most units (721) but Laptop earns more revenue.
+- The top 3 products (Laptop, Smartphone, Tablet) make up 76.8% of total revenue.
+- Best-performing city: Mumbai (13,069,000.00, 31.8% of revenue).
+- Lowest-performing city: Pune (4,202,300.00, 10.2%).
+- Highest average order value: Hyderabad (38,197.09).
+- 0.9% of revenue has no city recorded and is excluded from the city rankings.
